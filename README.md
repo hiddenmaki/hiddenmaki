@@ -15,7 +15,6 @@
 USER      : glmb
 ALIAS     : hiddenmaki
 INTEREST  : Web Development / Cybersecurity
-STATUS    : Learning • Building • Improving
 ```
 
 > "it works. don't ask why."
