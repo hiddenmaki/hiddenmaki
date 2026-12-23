@@ -17,13 +17,11 @@ ALIAS     : hiddenmaki
 INTEREST  : Web Development / Cybersecurity
 ```
 
-> "it works. don't ask why."
-
 ## `tech-stack`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,ts,react,nextjs,mysql,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode&theme=dark" />
 
 </div>
 
